@@ -25,7 +25,7 @@
 
   <PropertyGroup>
     <PackageId>BeatmapExporterGUI.Desktop</PackageId>
-    <Version>2.8.0</Version>
+    <Version>2.8.0-tachyon-53</Version>
     <FileVersion>2.8.0</FileVersion>
     <Authors>kabii</Authors>
     <Title>BeatmapExporter</Title>
